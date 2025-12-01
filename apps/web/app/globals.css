@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --purple-50: 250 245 255;
+    --purple-100: 243 232 255;
+    --purple-500: 168 85 247;
+    --purple-600: 147 51 234;
+    --purple-700: 126 34 206;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-white via-purple-50/30 to-purple-100/20 text-gray-900;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .focus-visible-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2;
+  }
+
+  .gradient-purple {
+    background: linear-gradient(135deg, #9333ea 0%, #a855f7 100%);
+  }
+
+  .gradient-purple-hover {
+    background: linear-gradient(135deg, #7e22ce 0%, #9333ea 100%);
+  }
+
+  .card {
+    @apply bg-white rounded-card shadow-card;
+  }
+
+  .card-hover {
+    @apply transition-shadow duration-200 hover:shadow-card-hover;
+  }
+}
+
